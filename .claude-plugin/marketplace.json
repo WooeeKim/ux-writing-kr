@@ -1,0 +1,20 @@
+{
+  "name": "ux-writing-kr",
+  "owner": {
+    "name": "WooeeKim"
+  },
+  "metadata": {
+    "description": "한국어 UI/UX 마이크로카피 스킬(말맛/malmat) 마켓플레이스 — 버튼·에러·온보딩 등 인터페이스 짧은 말을 한국어 네이티브로 뽑고 다듬는다.",
+    "version": "0.1.0",
+    "pluginRoot": "."
+  },
+  "plugins": [
+    {
+      "name": "ux-writing-kr",
+      "source": "./",
+      "description": "한국어 UX 마이크로카피 생성·비평 스킬. 번역투 제거 + 높임 일관 + 말맛 + 안심 설계. 정통 UX 라이팅 리서치 기반.",
+      "version": "0.1.0",
+      "keywords": ["korean", "ux-writing", "microcopy", "마이크로카피", "번역투", "말맛"]
+    }
+  ]
+}

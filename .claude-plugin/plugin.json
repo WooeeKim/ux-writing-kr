@@ -1,0 +1,13 @@
+{
+  "name": "ux-writing-kr",
+  "version": "0.1.0",
+  "description": "한국어 UI/UX 마이크로카피를 뽑고 다듬는 스킬 (말맛/malmat) — 버튼·에러·빈화면·온보딩·토스트·푸시·유도·다이얼로그·플레이스홀더·툴팁. 번역투 제거 + 높임 일관 + 한국 서비스 말맛 + 안심(reassurance) 설계. NN/g·《마이크로카피》·Material/HIG 등 정통 UX 라이팅 리서치를 한국어에 맞게 체화.",
+  "author": {
+    "name": "WooeeKim"
+  },
+  "homepage": "https://github.com/WooeeKim/ux-writing-kr",
+  "repository": "https://github.com/WooeeKim/ux-writing-kr",
+  "license": "MIT",
+  "keywords": ["korean", "ux-writing", "microcopy", "마이크로카피", "ux-라이팅", "번역투", "ui-copy", "말맛"],
+  "skills": ["./.claude/skills/"]
+}
